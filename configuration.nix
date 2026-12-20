@@ -68,9 +68,7 @@
   users.users.${config.iconfig.username} = {
     isNormalUser = true;
     extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
-    openssh.authorizedKeys.keys = [
-      config.iconfig.pubSshKey
-    ];
+    openssh.authorizedKeys.keys = config.iconfig.pubSshKey;
   };
 
   # List packages installed in system profile.

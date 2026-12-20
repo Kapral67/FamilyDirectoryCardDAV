@@ -14,7 +14,10 @@ in
     v4Gateway = mkOption { type = types.str; };
     v6Gateway = mkOption { type = types.str; };
     username = mkOption { type = types.str; };
-    pubSshKey = mkOption { type = types.str; };
+    pubSshKey = mkOption {
+      type = types.listOf types.str;
+      default = [ ];
+    };
     sshPort = mkOption { type = types.int; };
     githubUser = mkOption { type = types.str; };
     acmeEmail = mkOption { type = types.str; };
